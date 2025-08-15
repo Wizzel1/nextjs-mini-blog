@@ -25,7 +25,32 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+        <div className="container">
+          <main className="main-content">
+            {children}
+          </main>
+          <aside className="sidebar">
+            <nav>
+              <h3>Navigation</h3>
+              <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/blog">Blog Posts</a></li>
+              </ul>
+            </nav>
+            <section>
+              <h3>About</h3>
+              <p>Welcome to our mini blog! Here you'll find interesting posts and articles.</p>
+            </section>
+            <section>
+              <h3>Quick Links</h3>
+              <ul>
+                <li><a href="#recent">Recent Posts</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#archive">Archive</a></li>
+              </ul>
+            </section>
+          </aside>
+        </div>
       </body>
     </html>
   );
